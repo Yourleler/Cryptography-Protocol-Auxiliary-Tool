@@ -1,0 +1,12 @@
+.idea/
+frontend/node_modules/
+__pycache__/
+*.pyc
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/rag_index/
+backend/uploads/
+backend/resources/static_collected/
+checkpoints/
+backend/checkpoints/
